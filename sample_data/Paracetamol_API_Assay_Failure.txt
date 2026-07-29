@@ -1,0 +1,17 @@
+URGENT QUALITY ALERT & COMPLAINT REPORT
+From: Apex Pharmaceuticals Ltd (Quality Control Division)
+To: AIVOA Fine Chemicals API Facility
+Date: 2026-07-28
+Facility Code: APX-QA-9021
+
+Product: Paracetamol Active Pharmaceutical Ingredient (Micronized USP Grade)
+Batch Number: PAR-API-99420
+Manufacturing Date: 2026-03-10
+Expiry Date: 2029-03-09
+Quantity Affected: 250.0 kg (Bulk Fiber Drums)
+
+COMPLAINT DESCRIPTION:
+During receiving incoming QC testing at our tablet manufacturing site, Batch PAR-API-99420 yielded an Assay value of 96.8% (Specification requirement: 98.0% - 101.0% on dried basis per USP monograph). Related substances peak at RRT 0.82 exceeded the 0.15% limit at 0.42%. 
+
+Initial Severity: Critical
+Priority: High
